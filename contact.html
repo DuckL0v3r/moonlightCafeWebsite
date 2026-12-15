@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="Images/favicon.png" type="image/x-icon">
+    <title>Contact Us</title>
+    <link rel="stylesheet" type="text/css" href="Styles/site.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Isometra&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <a href="./index.html">
+            <img src="./Images/logo.jpg" height="70" width="70" class="circleImage">
+        </a>
+        <h1 class="banner">~ Moonlight cafe ~</h1>
+        <p>moonlightcafe.ca</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="schedule.html">Hours/Schedule</a></li>
+            <li class="notDisplayed"><a href="seating.html">Seating</a></li>
+            <li class="notDisplayed"><a href="staff.html">Staff</a></li>
+            <li class="notDisplayed"><a href="websites.html">Websites</a></li>
+            <li class="notDisplayed"><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    <main>
+        <form id="contactForm" name="contactForm" action="processor.html" method="GET">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br>
+            <p>What were you doing?</p>
+            <input type="radio" id="reading" name="activity" value="reading">
+            <label for="reading">Reading</label><br>
+            <input type="radio" id="working" name="activity" value="working">
+            <label for="working">Working</label><br>
+            <input type="radio" id="other" name="activity" value="other">
+            <label for="other">Other</label><br>
+            <p>What will you be talking about?</p>
+            <input type="checkbox" id="food" name="talk" value="food">
+            <label for="food">Food</label><br>
+            <input type="checkbox" id="atmosphere" name="talk" value="atmosphere">
+            <label for="atmosphere">Atmosphere</label><br>
+            <input type="checkbox" id="service" name="talk" value="service">
+            <label for="service">Service</label><br>
+            <label for="Felt">How did you feel about your experience?</label><br>
+            <input list="feeling" name="Felt" id="Felt">
+            <datalist id="feeling">
+                <option value="Great">
+                <option value="Good">
+                <option value="Okay">
+                <option value="Bad">
+                <option value="Terrible">
+            </datalist><br>
+            <label for="review">Leave a review:</label><br>
+            <textarea id="review" name="review" rows="4" cols="50"></textarea><br>
+            <input type="submit" value="Submit Review">
+        </form>
+    </main>
+    <footer>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="schedule.html">Hours/Schedule</a></li>
+            <li><a href="seating.html">Seating</a></li>
+            <li><a href="staff.html">Staff</a></li>
+            <li><a href="websites.html">Websites</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+             
+        </ul>
+    </footer>
+</body>
+
+</html>
